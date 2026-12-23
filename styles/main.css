@@ -1,0 +1,113 @@
+#living-title-screens {
+  position: fixed;
+  inset: 0;
+  z-index: 100000; /* above notifications */
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #0c0705;
+  color: #fff1da;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+
+  &.open { opacity: 1; }
+
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  .lts-background { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+
+  /* Keeps the text readable on any picture. */
+  .lts-background ~ .lts-panel::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -35% -45%;
+    background: radial-gradient(closest-side, rgb(0 0 0 / 62%), transparent);
+  }
+
+  .lts-panel {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: min(46vw, 56rem);
+    margin-bottom: 16vh;
+    text-align: center;
+  }
+
+  .lts-title {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font-family: "Modesto Condensed", "Palatino Linotype", Georgia, serif;
+    font-size: clamp(2.5rem, 6.4vw, 8rem);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: 0.01em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+    text-shadow: 0 0.04em 0 #3a1b0a, 0 0 0.5em color-mix(in srgb, var(--lts-accent) 55%, transparent), 0 0.1em 0.5em #000;
+  }
+
+  .lts-logo { max-width: 100%; max-height: 38vh; border: 0; object-fit: contain; filter: drop-shadow(0 0.5rem 1.5rem #000); }
+
+  .lts-subtitle {
+    margin: 1.2rem 0 2.2rem;
+    font-family: Signika, sans-serif;
+    font-size: clamp(1rem, 1.35vw, 1.6rem);
+    line-height: 1.4;
+    text-shadow: 0 1px 6px #000, 0 0 18px #000;
+  }
+
+  button {
+    width: auto;
+    height: auto;
+    min-height: 0;
+    color: #fff1da;
+    font-family: Signika, sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+
+    &:focus-visible { outline: 3px solid #fff1da; outline-offset: 3px; }
+  }
+
+  .lts-enter {
+    padding: 0.7rem 3rem;
+    border: 2px solid var(--lts-accent);
+    border-radius: 3px;
+    background: rgb(24 11 5 / 78%);
+    font-size: clamp(1.1rem, 1.4vw, 1.6rem);
+    box-shadow: 0 6px 24px rgb(0 0 0 / 60%);
+
+    &:hover { background: var(--lts-accent); color: #1d0d05; }
+  }
+
+  .lts-gm {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    display: flex;
+    gap: 0.5rem;
+
+    button {
+      padding: 0.4rem 0.9rem;
+      border: 1px solid rgb(255 241 218 / 35%);
+      border-radius: 3px;
+      background: rgb(16 8 4 / 72%);
+      font-size: 0.95rem;
+
+      &:hover { border-color: var(--lts-accent); background: rgb(48 24 12 / 90%); }
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  #living-title-screens .lts-panel { max-width: 88vw; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #living-title-screens { transition: none; }
+}

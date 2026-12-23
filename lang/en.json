@@ -1,0 +1,36 @@
+{
+  "LTS": {
+    "Control": "Living Title Screens",
+    "Theme": {
+      "Tavern": "Tavern",
+      "Campfire": "Campfire Night",
+      "Dungeon": "Dark Dungeon"
+    },
+    "Screen": {
+      "CloseAll": "Close for everyone",
+      "Setup": "Setup"
+    },
+    "Setup": {
+      "Title": "Living Title Screens",
+      "Menu": "Open setup",
+      "MenuHint": "Choose the theme and text of the title screen.",
+      "Heading": "Title",
+      "Subtitle": "Subtitle",
+      "Button": "Button text",
+      "Theme": "Theme",
+      "Logo": "Logo (replaces the title)",
+      "ShowOnJoin": "Show when someone joins",
+      "Save": "Save",
+      "Preview": "Preview for me",
+      "Show": "Show to everyone",
+      "Saved": "Title screen saved.",
+      "Background": "Background image",
+      "BackgroundHint": "Your own art in place of the animated theme.",
+      "Plus": "More themes, ambient sound and presets on Patreon"
+    },
+    "Default": {
+      "Subtitle": "Tonight, the story continues",
+      "Button": "Enter"
+    }
+  }
+}
