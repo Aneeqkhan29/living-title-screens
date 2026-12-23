@@ -4,10 +4,6 @@ import { getContent, ID, setOpen } from "./settings.js";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
-// One quiet line in the setup window. Empty hides it; it is never shown to Plus users.
-const PLUS_URL = "";
-const hasPlus = () => Boolean(game.modules.get(`${ID}-plus`)?.active);
-
 export class SetupApp extends HandlebarsApplicationMixin(ApplicationV2) {
   static DEFAULT_OPTIONS = {
     id: "living-title-screens-setup",
@@ -25,7 +21,7 @@ export class SetupApp extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 
   async _prepareContext() {
-    return { content: getContent(), themes: themeChoices(), plusUrl: hasPlus() ? "" : PLUS_URL };
+    return { content: getContent(), themes: themeChoices() };
   }
 
   /** The form as entered, on top of what is saved. Companion modules may add their own fields. */

@@ -28,7 +28,6 @@
     <label for="lts-join">{{localize "LTS.Setup.ShowOnJoin"}}</label>
     <div class="form-fields"><input id="lts-join" type="checkbox" name="showOnJoin" {{checked content.showOnJoin}}></div>
   </div>
-  {{#if plusUrl}}<p class="hint"><a href="{{plusUrl}}" target="_blank" rel="noopener">{{localize "LTS.Setup.Plus"}}</a></p>{{/if}}
   <footer class="form-footer">
     <button type="submit"><i class="fa-solid fa-floppy-disk" inert></i> {{localize "LTS.Setup.Save"}}</button>
     <button type="button" data-action="preview"><i class="fa-solid fa-eye" inert></i> {{localize "LTS.Setup.Preview"}}</button>

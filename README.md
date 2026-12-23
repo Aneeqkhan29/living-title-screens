@@ -22,9 +22,9 @@ As GM, open the Token controls and click the masks button. The setup window open
 
 Choose a theme and fill in the title, subtitle and button text. If you leave the title empty, the world name is used. A logo image replaces the title.
 
-Click Preview for me to check the screen on your own, or Show to everyone to put it up for the whole table. Close for everyone, at the top of the screen, takes it down again.
+Click Preview to check the screen on your own, or Show to all players to put it up for the whole table. Close for everyone, at the top of the screen, takes it down again.
 
-With Show when someone joins turned on, each person sees the screen when they load the world. It is on by default.
+With Show when a player joins turned on, each person sees the screen when they load the world. It is on by default.
 
 The module makes no sound. For anyone using Foundry's photosensitive mode or their system's reduced motion setting, the theme is a still picture.
 

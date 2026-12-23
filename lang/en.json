@@ -13,23 +13,22 @@
     "Setup": {
       "Title": "Living Title Screens",
       "Menu": "Open setup",
-      "MenuHint": "Choose the theme and text of the title screen.",
+      "MenuHint": "Pick a theme, set your title, and show it to your players.",
       "Heading": "Title",
       "Subtitle": "Subtitle",
       "Button": "Button text",
       "Theme": "Theme",
       "Logo": "Logo (replaces the title)",
-      "ShowOnJoin": "Show when someone joins",
+      "ShowOnJoin": "Show when a player joins",
       "Save": "Save",
-      "Preview": "Preview for me",
-      "Show": "Show to everyone",
-      "Saved": "Title screen saved.",
-      "Background": "Background image",
-      "BackgroundHint": "Your own art in place of the animated theme.",
-      "Plus": "More themes, ambient sound and presets on Patreon"
+      "Preview": "Preview",
+      "Show": "Show to all players",
+      "Saved": "Saved your title screen settings.",
+      "Background": "Custom background",
+      "BackgroundHint": "Use your own image instead of a built-in theme."
     },
     "Default": {
-      "Subtitle": "Tonight, the story continues",
+      "Subtitle": "Session starts soon",
       "Button": "Enter"
     }
   }
