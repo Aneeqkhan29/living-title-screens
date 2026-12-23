@@ -14,19 +14,44 @@ Paste this manifest URL: https://github.com/Aneeqkhan29/living-title-screens/rel
 
 Click Install, then enable Living Title Screens in your world.
 
-## How to use
+## GM guide
 
-As GM, open the Token controls and click the masks button. The setup window opens.
+### Your first title screen
+
+1. Click Token Controls on the left side of Foundry, then click the masks button. The setup window opens. Players do not see this button.
+2. Pick a theme: Tavern, Campfire Night or Dark Dungeon.
+3. Type a title, such as the name of tonight's adventure. If you leave it empty, the world name is used.
+4. Type a subtitle, such as "Chapter One", and change the text on the button if you like.
+5. Click Preview. Only you see the screen. Press Enter or Escape to go back to the setup window.
+6. Click Show to all players. The screen opens for everyone who is connected.
 
 ![Setup window](assets/setup.png)
 
-Choose a theme and fill in the title, subtitle and button text. If you leave the title empty, the world name is used. A logo image replaces the title.
+### What players see
 
-Click Preview to check the screen on your own, or Show to all players to put it up for the whole table. Close for everyone, at the top of the screen, takes it down again.
+Players see the title over the animated scene, with one button. Clicking it closes the screen for that player only, so people can go in when they are ready.
 
-With Show when a player joins turned on, each person sees the screen when they load the world. It is on by default.
+### Closing the screen
 
-The module makes no sound. For anyone using Foundry's photosensitive mode or their system's reduced motion setting, the theme is a still picture.
+Click Close for everyone in the top right corner. Until you do, anyone who joins late or reloads still gets the screen. The Setup button next to it takes you back to the setup window.
+
+### When to use it
+
+- Before the session: leave Show when a player joins turned on, and each player gets the screen as they load the world.
+- At a new chapter: open the setup window, change the title and click Show to all players.
+- During a break: put it up while people are away, then close it for everyone when you start again.
+
+If you don't want the screen to come back when somebody reloads in the middle of a session, turn off Show when a player joins and click Save.
+
+### Using your own art
+
+Choose an image under Custom background and it replaces the animated scene. An image under Logo replaces the title text.
+
+### Good to know
+
+- The module keeps one saved screen. Preview and Show to all players save your changes too.
+- It makes no sound.
+- For anyone using Foundry's photosensitive mode or their system's reduced motion setting, the theme is a still picture.
 
 ![Demo of the title screen in Foundry](assets/demo.gif)
 
