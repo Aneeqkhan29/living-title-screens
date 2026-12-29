@@ -10,7 +10,7 @@ There are three themes: Tavern, Campfire Night and Dark Dungeon. You can also us
 
 In Foundry, open Add-on Modules and click Install Module.
 
-Paste this manifest URL: https://github.com/Aneeqkhan29/living-title-screens/releases/latest/download/module.json
+Paste this manifest URL: https://github.com/NovaScriptsVTT/living-title-screens/releases/latest/download/module.json
 
 Click Install, then enable Living Title Screens in your world.
 
@@ -61,7 +61,7 @@ Videos: [demo](assets/demo.mp4), [all three themes](assets/themes.mp4)
 
 Living Title Screens needs Foundry VTT v14. It has been tested on v14.371 with D&D 5e 6.1.2, as GM and as a player. Other systems have not been tested yet.
 
-If something breaks on your setup, please [open an issue](https://github.com/Aneeqkhan29/living-title-screens/issues) and include your Foundry and system versions.
+If something breaks on your setup, please [open an issue](https://github.com/NovaScriptsVTT/living-title-screens/issues) and include your Foundry and system versions.
 
 ## For developers
 
