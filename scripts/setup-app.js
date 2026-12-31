@@ -1,6 +1,6 @@
 import { themeChoices } from "./registry.js";
 import { hideScreen, showScreen } from "./screen.js";
-import { getContent, ID, setOpen } from "./settings.js";
+import { countdownEnd, getContent, ID, setOpen } from "./settings.js";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -21,7 +21,13 @@ export class SetupApp extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 
   async _prepareContext() {
-    return { content: getContent(), themes: themeChoices() };
+    const choices = (group, names) => Object.fromEntries(names.map((n) => [n, `LTS.${group}.${n}`]));
+    return {
+      content: getContent(),
+      themes: themeChoices(),
+      positions: choices("Position", ["top", "middle", "bottom"]),
+      sizes: choices("Size", ["small", "normal", "large"])
+    };
   }
 
   /** The form as entered, on top of what is saved. Companion modules may add their own fields. */
@@ -40,7 +46,7 @@ export class SetupApp extends HandlebarsApplicationMixin(ApplicationV2) {
     const content = this.readForm();
     await this.close({ animate: false });
     await game.settings.set(ID, "content", content);
-    showScreen({ openSetup: SetupApp.open, onLeave: SetupApp.open });
+    showScreen({ endsAt: countdownEnd(getContent()), openSetup: SetupApp.open, onLeave: SetupApp.open });
   }
 
   static async #onShow() {

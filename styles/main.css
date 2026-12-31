@@ -85,6 +85,66 @@
     &:hover { background: var(--lts-accent); color: #1d0d05; }
   }
 
+  .lts-countdown {
+    margin: -1rem 0 2rem;
+    color: var(--lts-accent);
+    font-family: Signika, sans-serif;
+    font-size: clamp(1.3rem, 2vw, 2.4rem);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    text-shadow: 0 1px 6px #000, 0 0 18px #000;
+  }
+
+  &[data-position="top"] .lts-panel { align-self: start; margin: 9vh 0 0; }
+  &[data-position="bottom"] .lts-panel { align-self: end; margin: 0 0 7vh; }
+  &[data-size="small"] .lts-title { font-size: clamp(1.8rem, 4.2vw, 5.2rem); }
+  &[data-size="small"] .lts-logo { max-height: 24vh; }
+  &[data-size="large"] .lts-title { font-size: clamp(3rem, 8.6vw, 11rem); }
+  &[data-size="large"] .lts-logo { max-height: 50vh; }
+  &[data-size="large"] .lts-panel { max-width: min(62vw, 76rem); }
+
+  .lts-players {
+    position: absolute;
+    z-index: 1;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    width: min(15rem, 40vw);
+    padding: 0.8rem 1rem 1rem;
+    border: 1px solid rgb(255 241 218 / 22%);
+    border-radius: 4px;
+    background: rgb(16 8 4 / 78%);
+    font-family: Signika, sans-serif;
+
+    ul { max-height: 34vh; margin: 0; padding: 0; overflow-y: auto; list-style: none; }
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin: 0;
+      padding: 0.2rem 0;
+      font-size: 1.05rem;
+
+      i { flex: none; color: var(--player); filter: brightness(1.25); }
+      span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    }
+
+    .lts-is-away { opacity: 0.5; }
+    .lts-ready-count { margin: 0.5rem 0 0.6rem; opacity: 0.85; font-size: 0.95rem; }
+
+    .lts-ready {
+      width: 100%;
+      padding: 0.4rem 0.9rem;
+      border: 1px solid var(--lts-accent);
+      border-radius: 3px;
+      background: transparent;
+      font-size: 1.05rem;
+
+      &:hover { background: var(--lts-accent); color: #1d0d05; }
+      &[aria-pressed="true"] { border-color: rgb(255 241 218 / 35%); }
+    }
+  }
+
   .lts-gm {
     position: absolute;
     top: 1.25rem;
@@ -106,6 +166,8 @@
 
 @media (max-width: 900px) {
   #living-title-screens .lts-panel { max-width: 88vw; }
+  /* Room for the player list under the title on a narrow window. */
+  #living-title-screens:has(.lts-players) .lts-panel { align-self: start; margin-top: 12vh; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -25,6 +25,22 @@
     <p class="hint">{{localize "LTS.Setup.BackgroundHint"}}</p>
   </div>
   <div class="form-group">
+    <label for="lts-position">{{localize "LTS.Setup.Position"}}</label>
+    <div class="form-fields">
+      <select id="lts-position" name="position">{{selectOptions positions selected=content.position localize=true}}</select>
+      <select name="size" aria-label="{{localize "LTS.Setup.Size"}}">{{selectOptions sizes selected=content.size localize=true}}</select>
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="lts-countdown">{{localize "LTS.Setup.Countdown"}} <span class="units">({{localize "LTS.Setup.Minutes"}})</span></label>
+    <div class="form-fields"><input id="lts-countdown" type="number" name="countdown" value="{{content.countdown}}" min="0" max="600" step="1"></div>
+    <p class="hint">{{localize "LTS.Setup.CountdownHint"}}</p>
+  </div>
+  <div class="form-group">
+    <label for="lts-players">{{localize "LTS.Setup.ShowPlayers"}}</label>
+    <div class="form-fields"><input id="lts-players" type="checkbox" name="showPlayers" {{checked content.showPlayers}}></div>
+  </div>
+  <div class="form-group">
     <label for="lts-join">{{localize "LTS.Setup.ShowOnJoin"}}</label>
     <div class="form-fields"><input id="lts-join" type="checkbox" name="showOnJoin" {{checked content.showOnJoin}}></div>
   </div>

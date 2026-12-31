@@ -4,11 +4,15 @@
     "Theme": {
       "Tavern": "Tavern",
       "Campfire": "Campfire Night",
-      "Dungeon": "Dark Dungeon"
+      "Dungeon": "Dark Dungeon",
+      "Village": "Snowy Village"
     },
     "Screen": {
       "CloseAll": "Close for everyone",
-      "Setup": "Setup"
+      "Setup": "Setup",
+      "AddMinute": "Add 1 minute",
+      "StartsIn": "Starts in {time}",
+      "StartsNow": "Starting now"
     },
     "Setup": {
       "Title": "Living Title Screens",
@@ -25,11 +29,39 @@
       "Show": "Show to all players",
       "Saved": "Saved your title screen settings.",
       "Background": "Custom background",
-      "BackgroundHint": "Use your own image instead of a built-in theme."
+      "BackgroundHint": "Use your own image instead of a built-in theme.",
+      "Position": "Title position and size",
+      "Size": "Title size",
+      "Countdown": "Countdown",
+      "Minutes": "minutes",
+      "CountdownHint": "Starts when you press Show to all players. Use 0 for no countdown.",
+      "ShowPlayers": "Show who is here and ready"
     },
     "Default": {
       "Subtitle": "Session starts soon",
       "Button": "Enter"
+    },
+    "Position": {
+      "top": "Top",
+      "middle": "Middle",
+      "bottom": "Bottom"
+    },
+    "Size": {
+      "small": "Small",
+      "normal": "Normal",
+      "large": "Large"
+    },
+    "Ready": {
+      "Button": "I'm ready",
+      "NotReady": "Not ready",
+      "Count": "{ready} of {total} ready",
+      "away": "Not here yet",
+      "here": "Here",
+      "ready": "Ready"
+    },
+    "Key": {
+      "Name": "Show or close the title screen",
+      "Hint": "Shows the title screen to all players, or closes it for everyone."
     }
   }
 }
